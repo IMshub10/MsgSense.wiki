@@ -1,10 +1,10 @@
-Data Privacy Policy for NotifAI
+Data Privacy Policy for MsgSense
 
 Last Updated: 8-10-2023
 
-Welcome to NotifAI!
+Welcome to MsgSense!
 
-We are committed to protecting your privacy and ensuring a secure user experience. This Data Privacy Policy outlines what information we collect, how it is used, and how we safeguard your data. NotifAI is designed to operate primarily offline, and no SMS content is transmitted without your explicit consent.
+We are committed to protecting your privacy and ensuring a secure user experience. This Data Privacy Policy outlines what information we collect, how it is used, and how we safeguard your data. MsgSense is designed to operate primarily offline, and no SMS content is transmitted without your explicit consent.
 
 ⸻
 
@@ -12,7 +12,7 @@ Information We Collect
 
 1. SMS Data (Device-local)
 
-NotifAI reads your SMS messages only on your device to classify them into categories such as Transactional, Promotional, OTP, and more.
+MsgSense reads your SMS messages only on your device to classify them into categories such as Transactional, Promotional, OTP, and more.
 This information is processed locally and is not sent to any server unless you explicitly agree to share it for feedback or model improvement.
 
 2. App Usage Data
@@ -27,7 +27,7 @@ If you choose to submit feedback or correct a classification, that data may be t
 
 Third-Party Services
 
-NotifAI uses the following third-party services, which may collect limited technical data (not SMS content):
+MsgSense uses the following third-party services, which may collect limited technical data (not SMS content):
 * [Google Play Services](https://www.google.com/policies/privacy/)
 * [Firebase Crashlytics](https://firebase.google.com/support/privacy)
 
@@ -50,7 +50,7 @@ Data Security
 
 Links to Other Sites
 
-NotifAI may provide links to external resources (e.g., Help, Wiki, Privacy Policy). These are not operated by us.
+MsgSense may provide links to external resources (e.g., Help, Wiki, Privacy Policy). These are not operated by us.
 We recommend reviewing their respective Privacy Policies, as we are not responsible for their content or practices.
 
 ⸻
@@ -81,5 +81,5 @@ If you have questions or concerns, feel free to reach out:
 
 ⸻
 
-Thank you for using NotifAI!
+Thank you for using MsgSense!
 We value your trust and strive to keep your data safe and private.
